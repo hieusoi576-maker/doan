@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thể thao - Nguyễn Quốc Hiếu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="batBuocDangNhap()">
+    <div class="app-layout">
+        <aside class="side-menu">
+        <div>
+            <div class="side-profile">
+                <img src="images/avatar.jpg" alt="Nguyễn Quốc Hiếu">
+                <h2>Nguyễn Quốc Hiếu</h2>
+                <span>MSSV: 233148201112</span>
+            </div>
+            <ul class="side-nav-list">
+                <li><a href="index.html" class=""> Giới thiệu bản thân</a></li>
+                <li><a href="thpt.html" class=""> THPT Tân An</a></li>
+                <li><a href="sothich.html" class=""> Sở thích & Đam mê</a></li>
+                <li><a href="thethao.html" class="active"> Thể thao & Sức khỏe</a></li>
+                <li><a href="muctieu.html" class=""> Kỹ năng & Mục tiêu</a></li>
+            </ul>
+        </div>
+        <button class="btn-side-logout" onclick="dangXuatHeThong()">Đăng xuất tài khoản</button>
+    </aside>
+        <main class="main-area">
+            <header class="page-top-banner">
+                <div>
+                    <h1>Thể Thao & Rèn Luyện Sức Khỏe</h1>
+                    <p>Sinh viên CNTT ngồi máy tính nhiều nên vận động đều đặn là thói quen không thể thiếu</p>
+                </div>
+                <span class="badge-gold">4 buổi / tuần</span>
+            </header>
+
+            <div class="hobby-grid">
+                <article class="hobby-card">
+                    <h4>Cầu lông đánh đôi</h4>
+                    <p>Môn thể thao yêu thích nhất hiện tại. Mình thường đánh cầu lông cùng bạn bè vào các buổi chiều sau giờ học.</p>
+                </article>
+
+                <article class="hobby-card">
+                    <h4>Bơi lội</h4>
+                    <p>Giúp phát triển thể lực toàn diện, tăng sức bền hô hấp và giảm căng thẳng cực kỳ hiệu quả.</p>
+                </article>
+
+                <article class="hobby-card">
+                    <h4>Tập xà đơn & Hít đất</h4>
+                    <p>Tập luyện 20 phút mỗi sáng tại nhà giúp giữ cột sống khỏe mạnh, hạn chế mỏi vai gáy.</p>
+                </article>
+            </div>
+
+            <div class="bento-grid">
+                <section class="bento-box col-6">
+                    <h3>Lợi ích thể thao mang lại cho việc học</h3>
+                    <div class="info-rows">
+                        <div class="info-row"><span>Tần suất vận động</span><strong>4 – 5 buổi / tuần</strong></div>
+                        <div class="info-row"><span>Thời lượng mỗi buổi</span><strong>45 – 60 phút</strong></div>
+                        <div class="info-row"><span>Môn sở trường</span><strong>Cầu lông đôi nam</strong></div>
+                        <div class="info-row"><span>Hiệu quả rõ rệt</span><strong>Ngủ sâu giấc, tập trung học tốt hơn</strong></div>
+                    </div>
+                </section>
+
+                <section class="bento-box col-6">
+                    <h3>Tiện ích nhỏ: Tính chỉ số BMI sức khỏe</h3>
+                    <p style="font-size: 13.5px; color: #64748b; margin-bottom: 12px;">
+                        Mình tự code thêm công cụ tính nhanh chỉ số cơ thể bằng JavaScript:
+                    </p>
+                    <div class="bmi-form">
+                        <div class="bmi-field">
+                            <label for="chieu-cao">Chiều cao (cm)</label>
+                            <input type="number" id="chieu-cao" value="172">
+                        </div>
+                        <div class="bmi-field">
+                            <label for="can-nang">Cân nặng (kg)</label>
+                            <input type="number" id="can-nang" value="64">
+                        </div>
+                        <button type="button" class="btn-emerald" onclick="tinhBMI()">Tính BMI</button>
+                    </div>
+                    <div id="ket-qua-bmi" class="bmi-result">
+                        Chỉ số BMI mẫu: 21.6 – Thể trạng cân đối, khỏe mạnh!
+                    </div>
+                </section>
+            </div>
+
+        </main>
+    </div>
+    <script src="login.js"></script>
+    <script>
+        function tinhBMI() {
+            const h = parseFloat(document.getElementById("chieu-cao").value) / 100;
+            const w = parseFloat(document.getElementById("can-nang").value);
+            const box = document.getElementById("ket-qua-bmi");
+            if (!h || !w || h <= 0 || w <= 0) {
+                box.textContent = "Vui lòng nhập chiều cao và cân nặng hợp lệ!";
+                return;
+            }
+            const bmi = (w / (h * h)).toFixed(1);
+            let danhGia = "Thể trạng cân đối, khỏe mạnh!";
+            if (bmi < 18.5) danhGia = "Hơi gầy, cần bổ sung dinh dưỡng.";
+            else if (bmi >= 25) danhGia = "Hơi thừa cân, nên tăng cường vận động.";
+            box.textContent = "Chỉ số BMI của bạn là: " + bmi + " – " + danhGia;
+        }
+    </script>
+</body>
+</html>

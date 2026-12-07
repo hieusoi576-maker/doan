@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sở thích - Nguyễn Quốc Hiếu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="batBuocDangNhap()">
+    <div class="app-layout">
+        <aside class="side-menu">
+        <div>
+            <div class="side-profile">
+                <img src="images/avatar.jpg" alt="Nguyễn Quốc Hiếu">
+                <h2>Nguyễn Quốc Hiếu</h2>
+                <span>MSSV: 233148201112</span>
+            </div>
+            <ul class="side-nav-list">
+                <li><a href="index.html" class=""> Giới thiệu bản thân</a></li>
+                <li><a href="thpt.html" class=""> THPT Tân An</a></li>
+                <li><a href="sothich.html" class="active"> Sở thích & Đam mê</a></li>
+                <li><a href="thethao.html" class=""> Thể thao & Sức khỏe</a></li>
+                <li><a href="muctieu.html" class=""> Kỹ năng & Mục tiêu</a></li>
+            </ul>
+        </div>
+        <button class="btn-side-logout" onclick="dangXuatHeThong()">Đăng xuất tài khoản</button>
+    </aside>
+        <main class="main-area">
+            <header class="page-top-banner">
+                <div>
+                    <h1>Sở Thích & Đam Mê Cá Nhân</h1>
+                    <p>Những hoạt động giúp mình thư giãn, sáng tạo và nạp lại năng lượng sau giờ học</p>
+                </div>
+                <span class="badge-gold">Cân bằng cuộc sống</span>
+            </header>
+
+            <div class="hobby-grid">
+                <article class="hobby-card">
+                    <h4>Tùy biến bàn phím cơ & Góc học tập</h4>
+                    <p>Mình thích sắp xếp bàn làm việc gọn gàng, tìm hiểu về các loại switch bàn phím cơ để gõ code êm tay hơn.</p>
+                </article>
+
+                <article class="hobby-card">
+                    <h4> Xem phim</h4>
+                    <p>Thưởng thức các bộ phim hay, đặc biệt là những tác phẩm có yếu tố khoa học viễn tưởng hoặc phim tài liệu.</p>
+                </article>
+
+                <article class="hobby-card">
+                    <h4>Chơi game giải trí</h4>
+                    <p>Mình thích chơi các trò chơi chiến thuật, mô phỏng hoặc game indie để thư giãn và rèn luyện tư duy logic.</p>
+            </div>
+            <div class="bento-grid">
+                <section class="bento-box col-12">
+                    <h3>Nhịp sống cuối tuần yêu thích</h3>
+                    <div class="weekend-grid">
+                        <div class="weekend-card">
+                            <h4>Đạp xe dạo phố</h4>
+                            <p>Thư giãn và hít thở không khí trong lành sau một tuần học tập căng thẳng.</p>
+                        </div>
+                       
+                        <div class="weekend-card">
+                      
+                            <h4>Xem phim</h4>
+                            <p>Thưởng thức những bộ phim hay để giải trí và mở rộng kiến thức.</p>
+                        </div>
+                        <div class="weekend-card">
+                    
+                            <h4>Chơi game</h4>
+                            <p>Thư giãn và rèn luyện tư duy logic thông qua các trò chơi chiến thuật và mô phỏng.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+        
+        </main>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

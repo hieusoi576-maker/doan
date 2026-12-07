@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỹ năng & Mục tiêu - Nguyễn Quốc Hiếu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="batBuocDangNhap()">
+    <div class="app-layout">
+        <aside class="side-menu">
+        <div>
+            <div class="side-profile">
+                <img src="images/avatar.jpg" alt="Nguyễn Quốc Hiếu">
+                <h2>Nguyễn Quốc Hiếu</h2>
+                <span>MSSV: 233148201112</span>
+            </div>
+            <ul class="side-nav-list">
+                <li><a href="index.html" class=""> Giới thiệu bản thân</a></li>
+                <li><a href="thpt.html" class=""> THPT Tân An</a></li>
+                <li><a href="sothich.html" class=""> Sở thích & Đam mê</a></li>
+                <li><a href="thethao.html" class=""> Thể thao & Sức khỏe</a></li>
+                <li><a href="muctieu.html" class="active"> Kỹ năng & Mục tiêu</a></li>
+            </ul>
+        </div>
+        <button class="btn-side-logout" onclick="dangXuatHeThong()">Đăng xuất tài khoản</button>
+    </aside>
+        <main class="main-area">
+            <header class="page-top-banner">
+                <div>
+                    <h1>Kỹ Năng Hiện Có & Lộ Trình Mục Tiêu</h1>
+                    <p>Tổng hợp năng lực chuyên môn và bảng kế hoạch phấn đấu của Nguyễn Quốc Hiếu</p>
+                </div>
+                <span class="badge-gold">Định hướng Web Developer</span>
+            </header>
+
+            <div class="bento-grid">
+                <section class="bento-box col-12">
+                    <h3>Bộ kỹ năng chuyên môn & Kỹ năng mềm</h3>
+                    <div class="skill-badge-wrap">
+                        <div class="skill-chip"><span>HTML5 & Semantic Web</span><em>Khá tốt</em></div>
+                        <div class="skill-chip"><span>CSS3 Responsive & Grid</span><em>Khá tốt</em></div>
+                        <div class="skill-chip"><span>JavaScript DOM cơ bản</span><em>Đang nâng cao</em></div>
+                        <div class="skill-chip"><span>Lập trình C / C++</span><em>Nền tảng</em></div>
+                        <div class="skill-chip"><span>Cơ sở dữ liệu SQL</span><em>Cơ bản</em></div>
+                        <div class="skill-chip"><span>Làm việc nhóm & Git</span><em>Tốt</em></div>
+                        <div class="skill-chip"><span>Quản lý thời gian</span><em>Tốt</em></div>
+                    </div>
+                </section>
+
+                <section class="bento-box col-12">
+                    <h3>Bảng mục tiêu tương lai (Có thể đánh dấu hoàn thành)</h3>
+                    <div class="kanban-grid">
+                        <div class="kanban-col">
+                            <h4>Ngắn hạn (Năm học này)</h4>
+                            <label class="check-item">
+                                <input type="checkbox" checked>
+                                <span>Hoàn thành xuất sắc đồ án Thiết kế & Lập trình Web</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" checked>
+                                <span>Nắm chắc bố cục CSS Grid, Flexbox và JavaScript</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox">
+                                <span>Đạt điểm GPA học kỳ từ loại Khá – Giỏi trở lên</span>
+                            </label>
+                        </div>
+
+                        <div class="kanban-col">
+                            <h4>Trung hạn (Năm 3 – Năm 4)</h4>
+                            <label class="check-item">
+                                <input type="checkbox">
+                                <span>Học thành thạo ReactJS và kết nối REST API</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox">
+                                <span>Tham gia thực tập tại doanh nghiệp phần mềm ở Hải Phòng</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox">
+                                <span>Xây dựng 3 dự án cá nhân hoàn chỉnh trên GitHub</span>
+                            </label>
+                        </div>
+
+                        <div class="kanban-col">
+                            <h4>Sau tốt nghiệp</h4>
+                            <label class="check-item">
+                                <input type="checkbox">
+                                <span>Tốt nghiệp đúng hạn ngành CNTT – ĐH Hải Phòng</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox">
+                                <span>Trở thành Lập trình viên Fullstack chuyên nghiệp</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox">
+                                <span>Đóng góp các sản phẩm phần mềm hữu ích cho cộng đồng</span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+        </main>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

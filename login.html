@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập Portfolio - Nguyễn Quốc Hiếu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-bg">
+        <div class="login-box">
+            <span class="login-top-tag">ĐẠI HỌC HẢI PHÒNG • KHOA CNTT</span>
+            <h1>Chào mừng bạn!</h1>
+            <p class="desc">Đăng nhập để khám phá không gian cá nhân của <strong>Nguyễn Quốc Hiếu</strong>.</p>
+            <div id="login-msg" class="err-banner"></div>
+            <form onsubmit="xuLyDangNhap(event)">
+                <div class="form-field">
+                    <label for="inp-user">Tên tài khoản</label>
+                    <input type="text" id="inp-user" value="" required>
+                </div>
+                <div class="form-field">
+                    <label for="inp-pass">Mật khẩu </label>
+                    <div class="pass-wrap">
+                        <input type="password" id="inp-pass" value="" required>
+                        <button type="button" id="btn-toggle-pass" class="toggle-pass-btn" onclick="anHienMatKhau()">Hiện</button>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit-login">Mở trang giới thiệu</button>
+            </form>
+        
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

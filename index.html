@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bản thân - Nguyễn Quốc Hiếu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="batBuocDangNhap()">
+    <div class="app-layout">
+        <aside class="side-menu">
+        <div>
+            <div class="side-profile">
+                <img src="images/avatar.jpg" alt="Nguyễn Quốc Hiếu">
+                <h2>Nguyễn Quốc Hiếu</h2>
+                <span>MSSV: 233148201112</span>
+            </div>
+            <ul class="side-nav-list">
+                <li><a href="index.html" class="active"> Giới thiệu bản thân</a></li>
+                <li><a href="thpt.html" class=""> THPT Tân An</a></li>
+                <li><a href="sothich.html" class=""> Sở thích & Đam mê</a></li>
+                <li><a href="thethao.html" class=""> Thể thao & Sức khỏe</a></li>
+                <li><a href="muctieu.html" class=""> Kỹ năng & Mục tiêu</a></li>
+            </ul>
+        </div>
+        <button class="btn-side-logout" onclick="dangXuatHeThong()">Đăng xuất tài khoản</button>
+    </aside>
+        <main class="main-area">
+            <header class="page-top-banner">
+                <div>
+                    <h1>Xin chào! Mình là Nguyễn Quốc Hiếu</h1>
+                    <p>Sinh viên ngành Công nghệ thông tin – Trường Đại học Hải Phòng</p>
+                </div>
+                
+            </header>
+
+            <div class="bento-grid">
+                <section class="bento-box col-6">
+                    <h3>Thông tin cá nhân</h3>
+                    <div class="info-rows">
+                        <div class="info-row"><span>Họ và tên đầy đủ</span><strong>Nguyễn Quốc Hiếu</strong></div>
+                        <div class="info-row"><span>Ngày tháng năm sinh</span><strong>16/03/2005</strong></div>
+                        <div class="info-row"><span>Mã sinh viên</span><strong>233148201112</strong></div>
+                        <div class="info-row"><span>Trường cấp 3</span><strong>THPT Tân An</strong></div>
+                        <div class="info-row"><span>Trường đại học</span><strong>Khoa CNTT – ĐH Hải Phòng</strong></div>
+                    </div>
+                </section>
+
+                <section class="bento-box col-6">
+                    <h3>Giới thiệu ngắn & Phương châm sống</h3>
+                    <p style="margin-bottom: 14px; font-size: 14.5px; color: #334155;">
+                        Mình sinh năm 2005, hiện đang là sinh viên năm nhất/năm hai chuyên ngành Công nghệ thông tin tại Đại học Hải Phòng. Mình thích sự chỉn chu trong từng dòng code và luôn tìm cách biến những ý tưởng đơn giản thành sản phẩm trực quan, dễ dùng.
+                    </p>
+                    <div class="quote-highlight">
+                        “Không cần đi quá nhanh, chỉ cần mỗi ngày đều tiến bộ hơn chính mình của ngày hôm qua.”
+                    </div>
+                </section>
+
+                <section class="bento-box col-12">
+                    <h3>Tìm hiểu thêm về mình </h3>
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" onclick="moTab(event, 'tab-tinhcach')">Tính cách nổi bật</button>
+                        <button class="tab-btn" onclick="moTab(event, 'tab-hoctap')">Phong cách học tập</button>
+                        <button class="tab-btn" onclick="moTab(event, 'tab-congcu')">Phần mềm thường dùng</button>
+                    </div>
+                    <div id="tab-tinhcach" class="tab-pane active">
+                        Mình là người điềm tĩnh, biết lắng nghe và sẵn sàng hỗ trợ bạn bè, mình thường kiên nhẫn tìm nguyên nhân gốc rễ thay vì bỏ cuộc.
+                    </div>
+                    <div id="tab-hoctap" class="tab-pane">
+                        Mình ưu tiên học đi đôi với hành: sau mỗi buổi học lý thuyết trên giảng đường ĐH Hải Phòng, mình luôn tự xây dựng một trang web nhỏ hoặc bài tập thực hành để ghi nhớ cú pháp.
+                    </div>
+                    <div id="tab-congcu" class="tab-pane">
+                        Các công cụ đồng hành cùng mình hằng ngày gồm: <strong>Visual Studio Code</strong> để viết mã nguồn, <strong>Figma</strong> để phác thảo bố cục giao diện, và <strong>GitHub</strong> để lưu trữ bài tập.
+                    </div>
+                    <div id="tab-congcu" class="tab-pane">
+                         Mình luôn cố gắng học hỏi và nâng cao kỹ năng lập trình, đặc biệt là trong lĩnh vực phát triển web. Mình tin rằng sự kiên nhẫn và đam mê sẽ giúp mình đạt được những thành công trong tương lai.
+                    </div>
+                </section>
+            </div>
+
+            
+        </main>
+    </div>
+    <script src="login.js"></script>
+    <script>
+        function moTab(evt, tabId) {
+            document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            evt.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+</html>
